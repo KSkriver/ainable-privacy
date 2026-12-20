@@ -1,0 +1,15 @@
+# Claude Code per-user settings
+.claude/settings.local.json
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Local preview / scratch
+*.log
+.env
