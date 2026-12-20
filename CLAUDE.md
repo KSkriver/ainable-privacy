@@ -17,6 +17,7 @@ _config.yml                 Jekyll exclude list – repo-only files (CLAUDE.md, 
 assets/style.css            Shared styles, light/dark via prefers-color-scheme
 <app>/index.html            Product page: hero, Play Store button, screenshots, features
 <app>/images/               screenshot-1.webp … screenshot-3.webp (missing files show a placeholder)
+                            favicon-32.png, favicon-192.png, apple-touch-icon.png (from the app's ic_launcher-playstore.png)
 <app>/privacy/index.html    Privacy Policy (English)
 <app>/terms/index.html      Terms of Service (English)
 ```
