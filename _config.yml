@@ -1,0 +1,5 @@
+# GitHub Pages (Jekyll) – keep repo-only files off the live site.
+exclude:
+  - CLAUDE.md
+  - .claude/
+  - .gitignore
